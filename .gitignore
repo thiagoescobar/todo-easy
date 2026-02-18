@@ -1,0 +1,16 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Dependency directory (Go manages this via go.mod, no need to upload)
+vendor/
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Environment variables (Sensitive info)
+.env
